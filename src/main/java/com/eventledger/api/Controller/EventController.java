@@ -1,4 +1,4 @@
-package com.eventledger.api.EventController;
+package com.eventledger.api.Controller;
 
 import com.eventledger.api.dto.request.EventRequest;
 import com.eventledger.api.dto.response.BalanceResponse;
