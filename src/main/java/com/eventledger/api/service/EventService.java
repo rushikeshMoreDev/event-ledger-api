@@ -15,4 +15,6 @@ public interface EventService {
     List<EventResponse> getEventsByAccount(String accountId);
 
     BalanceResponse getBalanceByAccount(String accountId);
+
+    boolean eventExists(String eventId);
 }

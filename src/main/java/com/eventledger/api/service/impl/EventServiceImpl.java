@@ -43,6 +43,11 @@ public class EventServiceImpl implements EventService {
     }
 
     @Override
+    public boolean eventExists(String eventId) {
+        return eventRepository.existsByEventId(eventId);
+    }
+
+    @Override
     public EventResponse getEventById(String id) {
         Event event = eventRepository.findById(id)
                 .orElseThrow(() -> new EventNotFoundException("Event not found with id: " + id));

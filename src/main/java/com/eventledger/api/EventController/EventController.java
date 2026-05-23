@@ -25,12 +25,8 @@ public class EventController {
     public ResponseEntity<EventResponse> submitEvent(
             @Valid @RequestBody EventRequest request) {
         log.info("POST /events - eventId: {}", request.getEventId());
+        boolean isDuplicate = eventService.eventExists(request.getEventId());
         EventResponse response = eventService.submitEvent(request);
-
-        // if duplicate, return 200 OK; if new, return 201 Created
-        boolean isDuplicate = response.getEventId().equals(request.getEventId())
-                && response.getReceivedAt() != null;
-
         return ResponseEntity
                 .status(isDuplicate ? HttpStatus.OK : HttpStatus.CREATED)
                 .body(response);
