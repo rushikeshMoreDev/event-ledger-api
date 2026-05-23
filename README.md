@@ -26,16 +26,28 @@ cd api
 
 ## How to Start the Application
 
+**Mac/Linux:**
 ```bash
 ./mvnw spring-boot:run
+```
+
+**Windows:**
+```cmd
+mvnw.cmd spring-boot:run
 ```
 
 App runs on `http://localhost:8080`
 
 ## How to Run the Tests
 
+**Mac/Linux:**
 ```bash
 ./mvnw test
+```
+
+**Windows:**
+```cmd
+mvnw.cmd test
 ```
 
 ## API Endpoints
