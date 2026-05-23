@@ -20,7 +20,7 @@ and out-of-order event handling.
 
 Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/rushikeshMoreDev/event-ledger-api.git
 cd api
 ```
 
@@ -33,7 +33,7 @@ cd api
 
 **Windows:**
 ```cmd
-mvnw.cmd spring-boot:run
+mvnw.cmd clean spring-boot:run
 ```
 
 App runs on `http://localhost:8080`
